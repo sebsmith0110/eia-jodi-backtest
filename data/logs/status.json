@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T15:54:40Z",
+  "checked_at": "2026-11-30T19:47:04Z",
   "passed": true,
   "sources": {
     "eia_weekly": {
@@ -8,8 +8,8 @@
       "late": false
     },
     "eia_monthly": {
-      "latest": "2026-08-01",
-      "released": "2026-10-30",
+      "latest": "2026-09-01",
+      "released": "2026-11-30",
       "late": false
     },
     "jodi": {
