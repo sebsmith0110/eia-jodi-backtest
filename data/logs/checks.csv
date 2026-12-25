@@ -359,3 +359,13 @@ run_at,check,status,detail
 2026-12-24T14:29:31Z,eia_weekly on time,PASS,"latest week ends 2026-12-18 (due: week ending 2026-12-18, released Wed 23 Dec)"
 2026-12-24T14:29:31Z,eia_monthly on time,PASS,"latest month Sep 2026 (due: Sep 2026, released Mon 30 Nov)"
 2026-12-24T14:29:31Z,jodi on time,PASS,"latest month Oct 2026 (due: Oct 2026, released Mon 21 Dec)"
+2026-12-25T14:22:42Z,schema,PASS,6 columns as expected
+2026-12-25T14:22:42Z,required fields,PASS,"no nulls in month, flow, source"
+2026-12-25T14:22:42Z,duplicates,PASS,none
+2026-12-25T14:22:42Z,completeness,PASS,no gaps in 6 series
+2026-12-25T14:22:42Z,missing values,PASS,none
+2026-12-25T14:22:42Z,value range,PASS,"all within 0-50,000 kbd (actual 1.7-10,765.1)"
+2026-12-25T14:22:42Z,rows not shrinking,PASS,no series has fewer rows than last run
+2026-12-25T14:22:42Z,eia_weekly on time,PASS,"latest week ends 2026-12-18 (due: week ending 2026-12-18, released Wed 23 Dec)"
+2026-12-25T14:22:42Z,eia_monthly on time,PASS,"latest month Sep 2026 (due: Sep 2026, released Mon 30 Nov)"
+2026-12-25T14:22:42Z,jodi on time,PASS,"latest month Oct 2026 (due: Oct 2026, released Mon 21 Dec)"
