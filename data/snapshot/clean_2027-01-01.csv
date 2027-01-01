@@ -1781,8 +1781,10 @@ month,flow,source,value_kbd,assessment_code,days_covered
 2026-09-01,imports,eia_monthly,6351.0,,
 2026-09-01,imports,eia_weekly,6397.566666666667,,30
 2026-09-01,imports,jodi,6351.0667,1,
+2026-10-01,exports,eia_monthly,4165.0,,
 2026-10-01,exports,eia_weekly,4153.935483870968,,31
 2026-10-01,exports,jodi,4111.6774,1,
+2026-10-01,imports,eia_monthly,6302.0,,
 2026-10-01,imports,eia_weekly,6202.032258064516,,31
 2026-10-01,imports,jodi,6197.4194,1,
 2026-11-01,exports,eia_weekly,3723.233333333333,,30
